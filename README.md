@@ -26,7 +26,7 @@ and space complexity, clear invariants, and clean implementation practices.
 | **Backtracking**        | Combinations, Permutations, N-Queens, Constraint Satisfaction (Sudoku) | Branch-and-bound recursion                  | In-place swap, state pruning, diagonal conflict checks, constraint propagation |
 | **Graph**               | Grid Traversal, Topological Sort, Connectivity     | BFS, DFS, Kahn's Algorithm                  | Connected components, in-degree dependency ordering, DAG cycle detection |
 | **Bit Manipulation**    | Bitwise Arithmetic, Bitmasking                     | Bitwise XOR, AND, shift operations          | Carry propagation, in-place binary state transitions                     |
-| **Greedy**              | Change-Making, Interval Scheduling, Subsequence     | Local optimal choice, greedy exchange       | Greedy choice property, optimal substructure, resource reservation       |
+| **Greedy**              | Change-Making, Cost Minimization, Interval Scheduling | Local optimal choice, greedy exchange       | Greedy choice property, optimal substructure, resource reservation       |
 
 ---
 
