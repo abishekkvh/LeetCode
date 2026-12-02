@@ -24,7 +24,7 @@ and space complexity, clear invariants, and clean implementation practices.
 | **Stack & Queue**       | Monotonic Stack, LIFO Evaluation, Structure Adapters                   | Nearest greater element, expression parsing | Monotonic ordering maintenance, FIFO/LIFO emulation, bounded structures        |
 | **Dynamic Programming** | 1D Linear, State Machines, 2D Combinatorial                            | Tabulation, memoization, state transitions  | Optimal substructure, rolling variable compaction                              |
 | **Backtracking**        | Combinations, Permutations, N-Queens, Constraint Satisfaction (Sudoku) | Branch-and-bound recursion                  | In-place swap, state pruning, diagonal conflict checks, constraint propagation |
-| **Graph**               | Grid Traversal, Topological Sort, Connectivity                         | BFS, DFS, Kahn's Algorithm                  | Connected components, in-degree dependency ordering, DAG cycle detection       |
+| **Graph**               | Grid Traversal, Topological Sort, Connectivity, Union-Find             | BFS, DFS, Kahn's Algorithm, DSU             | Connected components, path compression, in-degree dependency ordering            |
 | **Bit Manipulation**    | Bitwise Arithmetic, Bitmasking                                         | Bitwise XOR, AND, shift operations          | Carry propagation, in-place binary state transitions                           |
 | **Greedy**              | Change-Making, Cost Minimization, Interval Scheduling                  | Local optimal choice, greedy exchange       | Greedy choice property, optimal substructure, resource reservation             |
 
