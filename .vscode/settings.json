@@ -17,7 +17,8 @@
         "Backtracking",
         "Graph",
         "Bit_Manipulation",
-        "Greedy"
+        "Greedy",
+        "Math"
     ],
     "java.format.settings.url": ".vscode/eclipse-formatter.xml",
     "java.format.settings.profile": "Allman",

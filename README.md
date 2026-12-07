@@ -27,6 +27,7 @@ and space complexity, clear invariants, and clean implementation practices.
 | **Graph**               | Grid Traversal, Topological Sort, Eulerian Path, Union-Find            | BFS, DFS, Kahn's, Hierholzer's, DSU         | Connected components, path compression, in-degree & Eulerian ordering            |
 | **Bit Manipulation**    | Bitwise Arithmetic, Bitmasking                                         | Bitwise XOR, AND, shift operations          | Carry propagation, in-place binary state transitions                           |
 | **Greedy**              | Change-Making, Cost Minimization, Interval Scheduling                  | Local optimal choice, greedy exchange       | Greedy choice property, optimal substructure, resource reservation             |
+| **Math**                | Number Theory, Digit Manipulation                                      | Modulo arithmetic, divisibility checks      | Zero-guard extraction, invariant preservation                                  |
 
 ---
 
@@ -55,7 +56,8 @@ and space complexity, clear invariants, and clean implementation practices.
 |-- Backtracking/
 |-- Graph/
 |-- Bit_Manipulation/
-`-- Greedy/
+|-- Greedy/
+`-- Math/
 ```
 
 All solutions follow the standard numerical prefix convention:
